@@ -2,7 +2,7 @@
 
 > **Project**
 > <br />
-> Course Unit: [Natural Language Processing](https://sigarra.up.pt/feup/pt/ucurr_geral.ficha_uc_view?pv_ocorrencia_id=542588), 2025/2026
+> Course Unit: [Natural Language Processing](https://sigarra.up.pt/feup/pt/ucurr_geral.ficha_uc_view?pv_ocorrencia_id=542588), 2024/2025
 > <br />
 > Faculty: **FEUP** (University of Porto)
 > <br />
